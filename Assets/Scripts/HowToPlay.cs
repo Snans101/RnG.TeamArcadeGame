@@ -19,13 +19,14 @@ public class HowToPlay : MonoBehaviour
     }
     public void RotateCamera()
     {
-        Camera.transform.rotation *= Quaternion.Euler(0, 180, 0);
         title.SetActive(false);
         goBackButton.SetActive(true);
+        Camera.transform.rotation = Quaternion.Euler(0f, 180f, 0f);
+        Debug.Log("Rotated");
     }
     public void RotateCameraBack()
     {
-        Camera.transform.rotation *= Quaternion.Euler(0, 180, 0);
+        Camera.transform.rotation = Quaternion.Euler(0f, 0f, 0f);
         title.SetActive(true);
         goBackButton.SetActive(false);
     }
