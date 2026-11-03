@@ -2,15 +2,15 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private GameObject target;
+    public float speed;
     void Start()
     {
-        
+        target = GameObject.Find("Target");
     }
-
-    // Update is called once per frame
     void Update()
     {
-        
+        float step = speed * Time.deltaTime;
+        transform.position = Vector3.MoveTowards(transform.position, target.transform.position, step);
     }
 }
