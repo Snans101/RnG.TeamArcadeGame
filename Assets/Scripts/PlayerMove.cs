@@ -6,6 +6,7 @@ public class PlayerMove : MonoBehaviour
     public InputAction move;
     public Vector2 moveInput;
     public float speed;
+    private SpriteRenderer 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
