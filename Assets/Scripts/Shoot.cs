@@ -24,6 +24,7 @@ public class Shoot : MonoBehaviour
             enemyHealth.EnemyH -= 5;
             Debug.Log("I fired gun");
         }
+        
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
