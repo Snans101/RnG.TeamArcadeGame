@@ -1,37 +1,30 @@
 using UnityEngine;
 
 
-public class HealthTrackers : MonoBehaviour
+public class PlayerHealthTrackers : MonoBehaviour
 {
-    public int maxHPOne = 100;
-    public int maxHPTwo = 100;
-   
-    public int maxTreeH = 500;
-
+    public int maxHP = 100;
+  
     public float HPOne;
-    public float HPTwo;
     
-   
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        MaxHealthAllP();
+        HPOne = maxHP;
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        if (HPOne < 1)
+        {
+            Destroy(gameObject);
+        }
     }
 
-    void MaxHealthAllP()
-    {
-        HPOne = maxHPOne;
-        HPTwo = maxHPTwo;
+  
         
-        
-    }
+   
 
     
 }
