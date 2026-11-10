@@ -463,6 +463,7 @@ GameObject:
   - component: {fileID: 792789807}
   - component: {fileID: 792789809}
   - component: {fileID: 792789808}
+  - component: {fileID: 792789810}
   m_Layer: 0
   m_Name: Player 2
   m_TagString: Untagged
@@ -620,7 +621,7 @@ BoxCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 792789804}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -686,6 +687,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &792789810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 792789804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7c1d40b1e1254a49837880628de94a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthTrackers
+  maxHP: 100
+  HP: 0
+  Damage: 2
+  EnemyHealth: {fileID: -4562064440194522180, guid: aec159ee031b96b4399ebc1544e079ae, type: 3}
 --- !u!1 &1166778461
 GameObject:
   m_ObjectHideFlags: 0
@@ -698,6 +715,7 @@ GameObject:
   - component: {fileID: 1166778464}
   - component: {fileID: 1166778463}
   - component: {fileID: 1166778462}
+  - component: {fileID: 1166778466}
   m_Layer: 0
   m_Name: Tree
   m_TagString: Untagged
@@ -852,6 +870,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1166778466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1166778461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43dc8d60537193748be7fb9a7488f231, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TreeTracker
+  TreeHMax: 500
+  TreeH: 0
 --- !u!1 &1176537356
 GameObject:
   m_ObjectHideFlags: 0
@@ -1095,6 +1127,7 @@ GameObject:
   - component: {fileID: 1417387464}
   - component: {fileID: 1417387466}
   - component: {fileID: 1417387467}
+  - component: {fileID: 1417387468}
   m_Layer: 0
   m_Name: Player 1
   m_TagString: Untagged
@@ -1342,6 +1375,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a14e7325c62f5d741827d66fe5415296, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerEnemyDetector
+--- !u!114 &1417387468
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1417387460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7c1d40b1e1254a49837880628de94a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthTrackers
+  maxHP: 100
+  HP: 0
+  Damage: 2
+  EnemyHealth: {fileID: -4562064440194522180, guid: aec159ee031b96b4399ebc1544e079ae, type: 3}
 --- !u!1 &1485970198
 GameObject:
   m_ObjectHideFlags: 0
