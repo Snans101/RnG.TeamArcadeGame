@@ -12,6 +12,9 @@ public class EnemyHealthTracker : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (EnemyH == 0)
+        {
+            Destroy(gameObject);
+        }
     }
 }
